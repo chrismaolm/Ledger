@@ -1,0 +1,8 @@
+{
+  "name": "截图记账",
+  "description": "离线截图自动识别记账助手：本地 ML Kit 中文 OCR 解析支付截图，智能提取金额、商户、支付渠道与分类，极简纸感账本与预算统计。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">截图记账</string>
+    <string name="nav_ledger">账单</string>
+    <string name="nav_insights">统计</string>
+    <string name="nav_scanner">识别</string>
+    <string name="nav_settings">我的</string>
+    <string name="notif_channel_monitor_name">截图自动监听服务</string>
+    <string name="notif_channel_monitor_desc">在后台监听授权的截图目录以便本地识别支付凭证</string>
+    <string name="notif_channel_receipt_name">账单识别提醒</string>
+    <string name="notif_channel_receipt_desc">识别到新支付截图时推送入账或确认提醒</string>
+    <string name="notif_monitor_title">截图记账守护中</string>
+    <string name="notif_monitor_text">纯本地离线识别，图片绝不上传云端</string>
+    <string name="action_add_expense">记一笔</string>
+    <string name="action_import_screenshots">导入截图</string>
+    <string name="cd_back">返回</string>
+    <string name="cd_close">关闭</string>
+    <string name="cd_receipt_thumbnail">支付截图缩略图</string>
+    <string name="cd_receipt_fullscreen">全屏支付截图</string>
+</resources>
